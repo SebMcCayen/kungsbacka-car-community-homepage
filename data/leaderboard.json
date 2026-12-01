@@ -1,6 +1,6 @@
 {
   "_generated": "Denna fil skrivs automatiskt av appens backend. Redigera INTE för hand — ändringar skrivs över.",
-  "generatedAt": "2026-12-01T07:00:47.583Z",
+  "generatedAt": "2026-12-01T08:00:24.931Z",
   "alltime": {
     "crownPoints": [
       {
@@ -27,7 +27,7 @@
         "rank": 1,
         "displayName": "SebMcCayen",
         "avatarPath": "profileImages/xV1gjtTwaCQDspVmPCUQa8D7tLs2/05fd2c2d-5739-49b3-b53c-7fa5b459ca15.png",
-        "value": 7250631.867590447
+        "value": 7284863.667044068
       },
       {
         "rank": 2,
@@ -39,7 +39,7 @@
         "rank": 3,
         "displayName": "ogredani",
         "avatarPath": "profileImages/QHRgNFNHHthaBnokFwIi1aGAKct2/28a8b800-7322-4a5a-8041-38ac9158fbcc.jpg",
-        "value": 3830679.42074237
+        "value": 3841943.9004676812
       }
     ],
     "events": [
@@ -126,7 +126,26 @@
   "month": {
     "yyyymm": "2026-12",
     "crownPoints": [],
-    "distance": [],
+    "distance": [
+      {
+        "rank": 1,
+        "displayName": "SebMcCayen",
+        "avatarPath": "profileImages/xV1gjtTwaCQDspVmPCUQa8D7tLs2/05fd2c2d-5739-49b3-b53c-7fa5b459ca15.png",
+        "value": 34231.79945362056
+      },
+      {
+        "rank": 2,
+        "displayName": "Jnymaan",
+        "avatarPath": "profileImages/lv1hfNnBmOcpEa9yFfw5sFTufvN2/3ee49aa2-5b40-48de-81f2-8bf5a26c2d78.jpg",
+        "value": 17942.667015430547
+      },
+      {
+        "rank": 3,
+        "displayName": "ogredani",
+        "avatarPath": "profileImages/QHRgNFNHHthaBnokFwIi1aGAKct2/28a8b800-7322-4a5a-8041-38ac9158fbcc.jpg",
+        "value": 11264.479725311052
+      }
+    ],
     "events": [],
     "convoys": [],
     "waves": [
