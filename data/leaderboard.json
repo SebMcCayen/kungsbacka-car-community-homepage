@@ -1,6 +1,6 @@
 {
   "_generated": "Denna fil skrivs automatiskt av appens backend. Redigera INTE för hand — ändringar skrivs över.",
-  "generatedAt": "2026-12-10T16:00:20.120Z",
+  "generatedAt": "2026-12-10T19:00:13.462Z",
   "alltime": {
     "crownPoints": [
       {
@@ -140,9 +140,9 @@
       },
       {
         "rank": 3,
-        "displayName": "Emil Dansken",
-        "avatarPath": "profileImages/5QzHSf3VJQP6r378WYzHz0zWve12/e8d54db6-28d4-4f97-a220-02d58ce22cd8.jpg",
-        "value": 13
+        "displayName": "Edvin_dg",
+        "avatarPath": "profileImages/gILaY4KB8GYyHr73atIySAe8Olh1/87d27850-c38c-4c73-a09d-6bc4232e0229.jpg",
+        "value": 25
       }
     ],
     "distance": [
@@ -160,9 +160,9 @@
       },
       {
         "rank": 3,
-        "displayName": "Jnymaan",
-        "avatarPath": "profileImages/lv1hfNnBmOcpEa9yFfw5sFTufvN2/3ee49aa2-5b40-48de-81f2-8bf5a26c2d78.jpg",
-        "value": 17942.667015430547
+        "displayName": "Edvin_dg",
+        "avatarPath": "profileImages/gILaY4KB8GYyHr73atIySAe8Olh1/87d27850-c38c-4c73-a09d-6bc4232e0229.jpg",
+        "value": 61314.88013373486
       }
     ],
     "events": [],
