@@ -1,6 +1,6 @@
 {
   "_generated": "Denna fil skrivs automatiskt av appens backend. Redigera INTE för hand — ändringar skrivs över.",
-  "generatedAt": "2026-12-31T23:00:37.841Z",
+  "generatedAt": "2027-01-01T00:00:36.857Z",
   "alltime": {
     "crownPoints": [
       {
@@ -126,7 +126,14 @@
   "month": {
     "yyyymm": "2027-01",
     "crownPoints": [],
-    "distance": [],
+    "distance": [
+      {
+        "rank": 1,
+        "displayName": "SoCivic 🚗",
+        "avatarPath": "profileImages/kMaqoRqqF2gIRZmPYUhQWXgXJl43/73577fb1-ff11-4100-861d-f1c727b3e1e9.jpg",
+        "value": 2163.4898508540387
+      }
+    ],
     "events": [],
     "convoys": [],
     "waves": []
